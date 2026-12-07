@@ -5,9 +5,9 @@
 **O teu telemóvel ou iPad como painel de controlo do PC.**
 Som, Discord, Rocket League ao vivo e temperaturas, num ecrã ao lado do teclado.
 
-[![Descarregar para Windows](https://img.shields.io/badge/Descarregar-Windows%2010%20%2F%2011-d92d20?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/RubenLaranjo/freedeck-releases/releases/latest/download/FreeDeck-win-Setup.exe)
+[![Descarregar para Windows](https://img.shields.io/badge/Descarregar-Windows%2010%20%2F%2011-d92d20?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/RubenLaranjo/FreeDeck/releases/latest/download/FreeDeck-win-Setup.exe)
 &nbsp;
-[![Última versão](https://img.shields.io/github/v/release/RubenLaranjo/freedeck-releases?style=for-the-badge&label=vers%C3%A3o&color=1f1f22)](https://github.com/RubenLaranjo/freedeck-releases/releases/latest)
+[![Última versão](https://img.shields.io/github/v/release/RubenLaranjo/FreeDeck?style=for-the-badge&label=vers%C3%A3o&color=1f1f22)](https://github.com/RubenLaranjo/FreeDeck/releases/latest)
 
 <img src="imagens/ipad-inicio.png" alt="FreeDeck no iPad: áudio, Discord e Rocket League no ecrã inicial" width="820">
 
@@ -46,7 +46,7 @@ Som, Discord, Rocket League ao vivo e temperaturas, num ecrã ao lado do teclado
 
 **1. Descarrega e abre o instalador**
 
-[**⬇ FreeDeck-win-Setup.exe**](https://github.com/RubenLaranjo/freedeck-releases/releases/latest/download/FreeDeck-win-Setup.exe) — não pede palavra-passe de administrador.
+[**⬇ FreeDeck-win-Setup.exe**](https://github.com/RubenLaranjo/FreeDeck/releases/latest/download/FreeDeck-win-Setup.exe) — não pede palavra-passe de administrador.
 
 **2. Se aparecer «O Windows protegeu o PC»**
 
@@ -87,7 +87,7 @@ Tudo no menu do ícone do FreeDeck, junto ao relógio:
 ## Atualizações
 
 Não tens de fazer nada. O FreeDeck procura versões novas aqui de 30 em 30 minutos, instala-as e reinicia sozinho. O telemóvel continua ligado.
-O que mudou em cada versão está em [Releases](https://github.com/RubenLaranjo/freedeck-releases/releases).
+O que mudou em cada versão está em [Releases](https://github.com/RubenLaranjo/FreeDeck/releases).
 
 ## Desinstalar
 
