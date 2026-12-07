@@ -1,9 +1,11 @@
 <div align="center">
 
+<img src="imagens/logo.png" alt="" width="96">
+
 # FreeDeck
 
 **O teu telemóvel ou iPad como painel de controlo do PC.**
-Som, Discord, Rocket League ao vivo e temperaturas, num ecrã ao lado do teclado.
+Som, Discord, Rocket League e Assetto Corsa ao vivo, e temperaturas, num ecrã ao lado do teclado.
 
 [![Descarregar para Windows](https://img.shields.io/badge/Descarregar-Windows%2010%20%2F%2011-d92d20?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/RubenLaranjo/FreeDeck/releases/latest/download/FreeDeck-win-Setup.exe)
 &nbsp;
@@ -22,6 +24,7 @@ Som, Discord, Rocket League ao vivo e temperaturas, num ecrã ao lado do teclado
 | 🔊 **Som** | Volume geral e de cada app (Spotify, Discord, jogo, browser…), silenciar com um toque. |
 | 🎧 **Discord** | Quem está na sala e quem está a falar, volume de cada pessoa, micro e som, entrar e sair de salas. |
 | 🚗 **Rocket League** | Marcador e tempo ao vivo, as duas equipas, os últimos golos com a velocidade, e as tuas estatísticas do dia. A página muda sozinha para o jogo quando começa. |
+| 🏎️ **Assetto Corsa** | Painel de corrida para o Assetto Corsa Competizione (e o Assetto Corsa original): mudança, rotações, velocidade, delta, tempos, pneus e travões, TC/ABS/BB/MAP, combustível, bandeiras e chuva. Abre sozinho quando entras em pista; não é preciso configurar nada. |
 | 🌡️ **PC** | Uso e temperatura do CPU e da GPU, sempre no canto de cima. |
 
 - **Nada para instalar no telemóvel:** abre no browser e fica no ecrã principal como uma app.
@@ -36,6 +39,12 @@ Som, Discord, Rocket League ao vivo e temperaturas, num ecrã ao lado do teclado
 
 <div align="center">
 <img src="imagens/ipad-rl.png" alt="Rocket League ao vivo no iPad" width="820">
+</div>
+
+<div align="center">
+<img src="imagens/ipad-ac.png" alt="Painel do Assetto Corsa no iPad" width="820">
+&nbsp;&nbsp;
+<img src="imagens/tel-ac.png" alt="Painel do Assetto Corsa no telemóvel" width="250">
 </div>
 
 ---
@@ -78,6 +87,7 @@ Tudo no menu do ícone do FreeDeck, junto ao relógio:
 
 | Opção | O que precisas |
 |---|---|
+| **Jogos ▸** | Um visto por jogo. Tira o visto ao jogo que não queres ver no telemóvel. |
 | **Configurar Discord…** | Criar uma «aplicação» tua no site do Discord (5 min). Passo a passo: [guia do Discord](guias/guia-discord.md). |
 | **Configurar Rocket League…** | Um clique em **Ativar** e reiniciar o jogo. Passo a passo: [guia do Rocket League](guias/guia-rocket-league.md). |
 | **Temperatura do CPU…** | O Windows não dá a temperatura do CPU sem um driver. O FreeDeck instala o PawnIO (gratuito, assinado) e pede autorização uma vez. A temperatura da GPU funciona sem nada. |
@@ -98,6 +108,7 @@ Desfaz tudo o que o FreeDeck mudou: configuração, ligação ao Discord, a linh
 
 - A página só existe **dentro da tua rede**. Nada passa pela internet nem por servidores de ninguém.
 - Só controla o PC quem tiver o **código secreto do teu QR code**. Para cortar o acesso a todos os telemóveis: menu → **Recomeçar…** (gera um código novo).
+- No Assetto Corsa só **lê** a memória partilhada que o jogo oferece (a mesma que usam os overlays); não mexe no jogo nem nos ficheiros.
 - No Rocket League só **lê** as estatísticas pela Stats API oficial da Psyonix; não mexe no jogo.
 
 ## Problemas
