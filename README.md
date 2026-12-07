@@ -108,6 +108,7 @@ Desfaz tudo o que o FreeDeck mudou: configuração, ligação ao Discord, a linh
 | Continua sem abrir | Provavelmente carregaste em *Cancelar* na Firewall. **Painel de Controlo → Firewall do Windows Defender → Permitir uma aplicação** → marca o **FreeDeck** em *Privada* e *Pública*. |
 | Diz «sem acesso» | O código mudou (alguém usou *Recomeçar*). Lê o QR code outra vez. |
 | Deixou de ligar de um dia para o outro | O router deu outro endereço ao PC. Lê o QR code outra vez e volta a pôr no ecrã principal. |
+| Outra coisa qualquer | Menu do FreeDeck → **Abrir pasta local** → envia o ficheiro `log.txt` a quem te deu o FreeDeck. |
 
 ---
 
